@@ -1,0 +1,4 @@
+questionary
+pyfiglet
+rich
+Pillow

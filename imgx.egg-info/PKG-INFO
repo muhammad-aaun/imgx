@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: imgx
+Version: 1.0
+Requires-Dist: questionary
+Requires-Dist: pyfiglet
+Requires-Dist: rich
+Requires-Dist: Pillow
+Dynamic: requires-dist

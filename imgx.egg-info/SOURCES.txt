@@ -1,0 +1,8 @@
+imgx_cli.py
+setup.py
+imgx.egg-info/PKG-INFO
+imgx.egg-info/SOURCES.txt
+imgx.egg-info/dependency_links.txt
+imgx.egg-info/entry_points.txt
+imgx.egg-info/requires.txt
+imgx.egg-info/top_level.txt

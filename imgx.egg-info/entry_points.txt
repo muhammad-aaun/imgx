@@ -1,0 +1,2 @@
+[console_scripts]
+imgx = imgx_cli:main
