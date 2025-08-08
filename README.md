@@ -1,4 +1,4 @@
-# 🖼️ imgx – CLI Image Converter for Developers & Designers
+# 🖼️ imgx – CLI Image Converter for Developers & Designers1
 
 ![demo](./demo.png)
 
